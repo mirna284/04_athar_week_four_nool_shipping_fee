@@ -1,0 +1,31 @@
+order_id,customer_name,governorate,weight_kg,order_total
+ORD-001,عمر محمود,Cairo,2.00,300.00
+ORD-002,عمر محمود,Giza,2.01,300.00
+ORD-003,مريم علي,Aswan,1.50,1500.00
+ORD-004,Omar Ali,Aswan,1.50,1499.99
+ORD-005,يوسف أحمد,  gIZa  ,1.00,200.00
+ORD-006,فاطمة حسن,Damietta,1.00,200.00
+ORD-007,عمر محمود,Cairo,0,300.00
+ORD-008,Mariam Hassan,Cairo,0.00,2000.00
+ORD-009,فاطمة حسن,Red Sea,1.00,357.72
+ORD-010,فاطمة حسن,Matrouh,1.99,1407.20
+ORD-011,مريم علي,Matrouh,4.00,2239.24
+ORD-012,Layla Mahmoud,Sharqia,0.50,2254.34
+ORD-013,Omar Ali,Assiut,3.25,2185.79
+ORD-014,Omar Ali,Minya,3.25,720.11
+ORD-015,عمر محمود,Sohag,1.99,777.99
+ORD-016,مريم علي,Sohag,2.50,1435.69
+ORD-017,Mariam Hassan,Giza,1.25,825.26
+ORD-018,عمر محمود,Red Sea,2.00,1321.21
+ORD-019,مريم علي,Minya,4.00,1840.93
+ORD-020,فاطمة حسن,Giza,1.99,2151.63
+ORD-021,مريم علي,Matrouh,1.99,377.88
+ORD-022,فاطمة حسن,Red Sea,1.00,599.85
+ORD-023,يوسف أحمد,Qalyubia,1.50,1426.58
+ORD-024,Nour El-Din,Minya,0.50,1198.22
+ORD-025,سلمى إبراهيم,Alexandria,1.50,1302.87
+ORD-026,عمر محمود,Monufia,2.00,237.07
+ORD-027,سلمى إبراهيم,Red Sea,1.25,941.67
+ORD-028,سلمى إبراهيم,Sharqia,4.00,1359.89
+ORD-029,Nour El-Din,Sharqia,1.99,1215.18
+ORD-030,Nour El-Din,Matrouh,1.50,1143.42
