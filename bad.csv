@@ -1,0 +1,3 @@
+order_id,customer_name,governorate,weight_kg,order_total
+ORD-901,Test Row,Cairo,abc,300.00
+ORD-902,Test Row,Giza,1.0,300.00
