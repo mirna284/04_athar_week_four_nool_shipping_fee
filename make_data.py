@@ -93,7 +93,8 @@ def build_rows() -> list[dict[str, str]]:
 def main() -> None:
     path = Path(__file__).with_name("orders.csv")
     with path.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=COLUMNS)
+        # lineterminator="\n" keeps the file identical on every OS.
+        writer = csv.DictWriter(handle, fieldnames=COLUMNS, lineterminator="\n")
         writer.writeheader()
         writer.writerows(build_rows())
     print(f"wrote {path.name}: {ROWS} orders")
